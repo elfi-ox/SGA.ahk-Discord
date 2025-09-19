@@ -1,0 +1,1 @@
+# SGA.ahk-Discord
